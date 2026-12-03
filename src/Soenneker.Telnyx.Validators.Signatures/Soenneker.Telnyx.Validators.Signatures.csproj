@@ -47,6 +47,6 @@
 
     <ItemGroup>
         <PackageReference Include="Soenneker.Cryptography.Ed25519" Version="11.0.187" />
-        <PackageReference Include="Soenneker.Telnyx.PublicKeys" Version="11.0.147" />
+        <PackageReference Include="Soenneker.Telnyx.PublicKeys" Version="11.0.148" />
     </ItemGroup>
 </Project>
